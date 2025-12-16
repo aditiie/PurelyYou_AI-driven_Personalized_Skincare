@@ -1,0 +1,19 @@
+[project]
+name = "acnecare-skincare-recommendations"
+version = "1.0.0"
+description = "A Streamlit-based skincare recommendation app using ML to suggest products and remedies for acne concerns, with image analysis, Indian Rupee pricing, and Ayurvedic remedies"
+requires-python = ">=3.11"
+dependencies = [
+    "matplotlib>=3.10.1",
+    "numpy>=2.2.4",
+    "opencv-python>=4.11.0.86",
+    "opencv-python-headless>=4.11.0.86",
+    "pandas>=2.2.3",
+    "pillow>=11.1.0",
+    "plotly>=6.0.1",
+    "psycopg2-binary>=2.9.10",
+    "scikit-learn>=1.6.1",
+    "sqlalchemy>=2.0.40",
+    "streamlit>=1.43.2",
+    "trafilatura>=2.0.0",
+]
